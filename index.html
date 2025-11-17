@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Produtos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Lista de Produtos 🛒</h1>
+    </header>
+
+    <main>
+        <section class="input-section">
+            <div class="input-container">
+                <input 
+                    type="text" 
+                    id="productInput" 
+                    placeholder="Digite o nome do produto..."
+                    maxlength="100"
+                >
+                <button id="addButton" class="btn btn-primary">Adicionar</button>
+            </div>
+        </section>
+
+        <section class="list-section">
+            <ul id="productList" class="product-list">
+                <!-- Os produtos serão adicionados aqui via JavaScript -->
+            </ul>
+            <button id="clearButton" class="btn btn-secondary">Limpar lista</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Lista de Produtos</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
